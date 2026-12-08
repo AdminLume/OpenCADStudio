@@ -1,0 +1,8 @@
+# Sert le bundle statique. Seul le serveur de staging de Lume l'appelle, par le réseau privé de Railway.
+:{$PORT:8080} {
+	root * /srv
+	encode zstd gzip
+	file_server
+	@racine path /
+	respond @racine "Open CAD Studio (GPL-3.0) : https://github.com/AdminLume/OpenCADStudio" 200
+}
